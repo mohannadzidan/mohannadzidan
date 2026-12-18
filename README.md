@@ -1,50 +1,37 @@
-*hey*, i'm **Mohannad**, fullstack engineer. mass produces web apps. mass consumed by AI.
+### Hey, I'm Mohannad Zidan
 
-i've been building things across fintech, logistics, SaaS, and telecom for a while now - high-traffic apps, multi-tenant platforms, chrome extensions, desktop apps, you name it. i care a lot about performance, type safety, and shipping things that actually work well.
+**Senior Software Engineer** at **VOIS (Vodafone)** in Cairo, Egypt — shipping across **full-stack web, AI/LLM infrastructure, and low-level systems**.
 
-lately though, i'm deep in the AI rabbit hole. LangChain, LangGraph, agentic workflows, tool-using agents, finetuning... basically if it involves making LLMs do useful things, i'm probably already building something with it at 2 AM. not "apps with an AI button" - apps where AI *is* the architecture.
+I don't stay in one specialty: whether it's cutting web load times by 88%+, building a fault-tolerant LLM gateway, linking custom C code into a locked smartwatch's firmware, or writing a mainline Linux CPU scaling driver — whatever stands between an idea and a shipped product, I go fix it.
 
-<div align="center">
+> Open to senior roles (Remote · Europe · Gulf · Cairo)
 
-[![Website](https://img.shields.io/badge/my_portfolio-white?style=flat)](https://my-great-website.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohannad-zidan)
-[![Email](https://img.shields.io/badge/-mohannad.s.zidan@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:mohannad.s.zidan@gmail.com)
-
-</div>
-
----
-
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?logo=next.js&logoColor=white)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?logo=redux&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/-Socket.IO-010101?logo=socket.io&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black)
-![TypeORM](https://img.shields.io/badge/-TypeORM-FE0803?logo=typeorm&logoColor=white)
-![Mongoose](https://img.shields.io/badge/-Mongoose-880000?logo=mongoose&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
-![Electron](https://img.shields.io/badge/-Electron-47848F?logo=electron&logoColor=white)
-![Capacitor](https://img.shields.io/badge/-Capacitor-119EFF?logo=capacitor&logoColor=white)
-![Vitest](https://img.shields.io/badge/-Vitest-6E9F18?logo=vitest&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?logo=langchain&logoColor=white)
-![Unity](https://img.shields.io/badge/-Unity-000000?logo=unity&logoColor=white)
-
-...and more
+<p>
+  <a href="https://www.mozidan.com"><strong>Portfolio (mozidan.com)</strong></a> ·
+  <a href="https://www.mozidan.com/projects">Case Studies</a> ·
+  <a href="https://www.mozidan.com/resume.pdf">Résumé (PDF)</a> ·
+  <a href="https://www.linkedin.com/in/mohannadzidan">LinkedIn</a> ·
+  <a href="mailto:mohannad.s.zidan@gmail.com">Email</a>
+</p>
 
 ---
 
-when i'm not shipping features or arguing with an LLM, i'm probably brewing pour-over coffee, tinkering with Unity3D, or convincing my finetuned LLM model that it's smarter than it thinks.
+### Selected Builds
 
-> most of what i build doesn't live here - this is just the tip of the iceberg.
+- **[Physar](https://github.com/mohannadzidan/llm-router)** ([case study](https://www.mozidan.com/projects/physar)) — Fault-tolerant LLM gateway in TypeScript speaking both OpenAI & Anthropic APIs, with per-(key, model) circuit breakers, live fallback routing, and request cost telemetry.
+- **[Wristling](https://www.mozidan.com/projects/wristling)** — Reverse-engineered an undocumented RT-Thread smartwatch and BLE protocol, linked custom C/LVGL code natively into its firmware, and wired voice LLM commands through Android + Physar.
+- **[Mainline Linux (SDM636 / SDM660)](https://www.mozidan.com/projects/sdm660-mainline-linux)** — Built a CPU frequency scaling driver in C for a 2018 Redmi Note 5 Pro on mainline Linux and reviewed the upstream [SDM660 OSM clock driver](https://github.com/sdm660-mainline/linux/pull/239).
+- **[Trillion Wallets](https://wallets.trillionworx.com)** ([case study](https://www.mozidan.com/projects/trillion-wallets)) — Offline-first budgeting app (Fastify, PostgreSQL) with an Android companion that parses bank SMS alerts automatically.
+- **[Code Pickaxe](https://github.com/mohannadzidan/code-pickaxe)** ([case study](https://www.mozidan.com/projects/code-pickaxe)) — Static analysis tool that turns TypeScript repositories into interactive, navigable dependency graphs.
+- **[SuperFit](https://github.com/mohannadzidan/superfit)** ([case study](https://www.mozidan.com/projects/superfit)) — Chrome extension using LangChain & Ollama (local or cloud LLMs) to stream skill-gap analysis on job posts.
+- **[Hydra Launcher](https://www.mozidan.com/projects/hydra)** — Merged Arabic localization ([#349](https://github.com/hydralauncher/hydra/pull/349)) and UI fixes ([#351](https://github.com/hydralauncher/hydra/pull/351)) into an 18k+ star open-source Electron/React launcher.
+
+---
+
+### Core Stack
+
+- **Frontend & Desktop:** TypeScript, React, Next.js, Tailwind CSS, Electron, Chrome Extensions
+- **Backend & Data:** Node.js, Fastify, NestJS, Express, PostgreSQL, SQLite, Drizzle ORM, MongoDB, Redis, Socket.io
+- **AI / LLM:** OpenAI & Anthropic APIs, LangChain, LangGraph, Ollama, Agentic Workflows, LLM Routing & Observability
+- **Systems & Embedded:** C, Linux Kernel, RT-Thread, LVGL, Bluetooth Low Energy (BLE), Reverse Engineering
+- **Infra & Quality:** Docker, CI/CD, Distributed Tracing, Playwright, Vitest
